@@ -1,0 +1,504 @@
+/* =========================================
+   GENERAL PAGE STYLES
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #9dc17e;
+    color: #26332f;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: #b05a32;
+}
+
+a:hover {
+    color: #6f3822;
+}
+
+
+/* =========================================
+   HEADER / HERO
+========================================= */
+
+.hero {
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    color: white;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.42);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    padding: 40px;
+}
+
+.home-hero {
+    background-image: url("images/jasper-home.jpg");
+}
+
+.explore-hero {
+    background-image: url("images/maligne-lake.jpg");
+}
+
+.plan-hero {
+    background-image: url("images/jasper-road.jpg");
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    line-height: 1.15;
+    margin: 10px 0 20px;
+}
+
+.hero-text {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* =========================================
+   EYEBROW TEXT
+========================================= */
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #c97a45;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.main-nav {
+    background-color: #20352f;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-name {
+    color: white;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #e4a76e;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    padding: 70px 25px;
+}
+
+.intro-section {
+    background-color: #f4f1e9;
+}
+
+.intro-section h2,
+.destination-section h2,
+.feature-section h2,
+.activity-section h2,
+.resources-section h2,
+.facts-section h2,
+.checklist-section h2 {
+    color: #20352f;
+    font-size: 2.2rem;
+    margin-top: 10px;
+}
+
+.intro-section p,
+.destination-section p {
+    font-size: 1.08rem;
+}
+
+
+/* =========================================
+   IMAGES AND FIGURES
+========================================= */
+
+.image-section {
+    background-color: #20352f;
+    padding: 50px 25px;
+}
+
+figure {
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18);
+}
+
+figcaption {
+    background-color: #e8e3d8;
+    padding: 12px 15px;
+    font-size: 0.9rem;
+    color: #4c5651;
+}
+
+figcaption a {
+    font-weight: bold;
+}
+
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.feature-section {
+    background-color: white;
+}
+
+.card-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.card {
+    flex: 1;
+    background-color: #f4f1e9;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 5px solid #b05a32;
+}
+
+.card h3 {
+    color: #20352f;
+    font-size: 1.5rem;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.button {
+    display: inline-block;
+    background-color: #b05a32;
+    color: white;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #6f3822;
+    color: white;
+}
+
+
+/* =========================================
+   FACTS AND LISTS
+========================================= */
+
+.facts-section {
+    background-color: #dfe5df;
+}
+
+.feature-list,
+.activity-list,
+.packing-list,
+.responsible-list,
+.numbered-list {
+    padding: 25px 25px 25px 45px;
+    background-color: white;
+    border-left: 5px solid #b05a32;
+}
+
+.feature-list li,
+.activity-list li,
+.packing-list li,
+.responsible-list li,
+.numbered-list li {
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   DESTINATION SECTIONS
+========================================= */
+
+.destination-section {
+    background-color: white;
+}
+
+.destination-section.alternate {
+    background-color: #f4f1e9;
+}
+
+
+/* =========================================
+   ACTIVITY SECTION
+========================================= */
+
+.activity-section {
+    background-color: #dfe5df;
+}
+
+
+/* =========================================
+   CALLOUT
+========================================= */
+
+.callout-section {
+    background-color: #20352f;
+    color: white;
+    text-align: center;
+}
+
+.callout-section h2 {
+    color: white;
+    font-size: 2.2rem;
+}
+
+
+/* =========================================
+   RESOURCES
+========================================= */
+
+.resources-section {
+    background-color: #e8e3d8;
+}
+
+.resources-section ul {
+    padding-left: 25px;
+}
+
+.resources-section li {
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background-color: #182723;
+    color: white;
+    padding: 50px 25px 20px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.footer-content > div {
+    flex: 1;
+}
+
+.footer-content h3 {
+    color: #e4a76e;
+}
+
+footer a {
+    color: #e4a76e;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #53625c;
+    margin-top: 35px;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
+
+
+/* =========================================
+   404 ERROR PAGE
+========================================= */
+
+.error-page {
+    background-color: #f4f1e9;
+}
+
+.error-header {
+    background-color: #20352f;
+    color: white;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.error-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.error-header h1 {
+    font-size: 3rem;
+}
+
+.error-section {
+    text-align: center;
+}
+
+.error-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-text {
+        font-size: 1.05rem;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content {
+        padding: 25px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .site-name {
+        font-size: 1.2rem;
+    }
+
+    .intro-section h2,
+    .destination-section h2,
+    .feature-section h2,
+    .activity-section h2,
+    .resources-section h2,
+    .facts-section h2,
+    .checklist-section h2 {
+        font-size: 1.8rem;
+    }
+
+}
